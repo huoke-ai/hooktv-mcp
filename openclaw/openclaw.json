@@ -1,0 +1,13 @@
+{
+  "acp": {
+    "mcpServers": {
+      "hooktv": {
+        "transport": "http",
+        "url": "https://hooktv.cn/api/mcp",
+        "headers": {
+          "Authorization": "Bearer ${HOOKTV_TOKEN}"
+        }
+      }
+    }
+  }
+}

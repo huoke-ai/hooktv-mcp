@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "hooktv": {
+      "url": "https://hooktv.cn/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${HOOKTV_TOKEN}"
+      }
+    }
+  }
+}

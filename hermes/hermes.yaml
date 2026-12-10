@@ -1,0 +1,7 @@
+# 追加到 Hermes 配置文件的 mcp_servers 段
+
+mcp_servers:
+  hooktv:
+    url: "https://hooktv.cn/api/mcp"
+    headers:
+      Authorization: "Bearer ${HOOKTV_TOKEN}"
