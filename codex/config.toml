@@ -1,7 +1,4 @@
 # 追加到 ~/.codex/config.toml
 
-[[mcp_servers]]
-name = "hooktv"
-transport = "http"
+[mcp_servers.hooktv]
 url = "https://hooktv.cn/api/mcp"
-bearer_token_env_var = "HOOKTV_TOKEN"

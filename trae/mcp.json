@@ -2,10 +2,7 @@
   "mcpServers": {
     "hooktv": {
       "type": "streamable-http",
-      "url": "https://hooktv.cn/api/mcp",
-      "headers": {
-        "Authorization": "Bearer ${HOOKTV_TOKEN}"
-      }
+      "url": "https://hooktv.cn/api/mcp"
     }
   }
 }
